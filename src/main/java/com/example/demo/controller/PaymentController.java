@@ -89,7 +89,7 @@ public class PaymentController {
                 return ResponseEntity.status(HttpStatus.BAD_REQUEST).body("Payment verification failed");
             }
         } catch (Exception e) {
-            e.printStackTrace();
+            e.printStackTrace(); 
             return ResponseEntity.status(HttpStatus.INTERNAL_SERVER_ERROR).body("Error verifying payment: " + e.getMessage());
         }
     }

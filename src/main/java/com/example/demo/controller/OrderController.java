@@ -17,12 +17,7 @@ public class OrderController {
     @Autowired
     private OrderService orderService;
 
-    /**
-     * Fetches all successful orders for the authenticated user.
-     *
-     * @param request HttpServletRequest containing the authenticated user details.
-     * @return A ResponseEntity containing the user's role, username, and their orders.
-     */
+   
     @GetMapping
     public ResponseEntity<Map<String, Object>> getOrdersForUser(HttpServletRequest request) {
         try {
