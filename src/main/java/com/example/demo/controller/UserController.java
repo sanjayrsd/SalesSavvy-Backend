@@ -14,7 +14,7 @@ import com.example.demo.entity.User;
 import com.example.demo.service.UserService;
 
 @RestController
-@CrossOrigin(origins = "http://sales-savvy-iota.vercel.app")
+@CrossOrigin(origins = "https://sales-savvy-iota.vercel.app")
 @RequestMapping("/api/users")
 public class UserController {
 

@@ -16,7 +16,7 @@ import java.util.List;
 import java.util.Map;
 
 @RestController
-@CrossOrigin(origins = "http://sales-savvy-iota.vercel.app", allowCredentials = "true")
+@CrossOrigin(origins = "https://sales-savvy-iota.vercel.app", allowCredentials = "true")
 @RequestMapping("/api/products")
 public class ProductController {
 

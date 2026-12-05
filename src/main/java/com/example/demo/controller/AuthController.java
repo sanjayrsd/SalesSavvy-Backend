@@ -20,7 +20,7 @@ import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
 
 @RestController
-@CrossOrigin(origins = "http://sales-savvy-iota.vercel.app", allowCredentials = "true")
+@CrossOrigin(origins = "https://sales-savvy-iota.vercel.app", allowCredentials = "true")
 @RequestMapping("/api/auth")
 
 public class AuthController {

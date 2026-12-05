@@ -17,7 +17,7 @@ import java.util.Map;
 import java.util.stream.Collectors;
 
 @RestController
-@CrossOrigin(origins = "http://sales-savvy-iota.vercel.app", allowCredentials = "true")
+@CrossOrigin(origins = "https://sales-savvy-iota.vercel.app", allowCredentials = "true")
 @RequestMapping("/api/payment")
 public class PaymentController {
 
